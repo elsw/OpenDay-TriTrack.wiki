@@ -6,7 +6,7 @@ The best way to edit code easily is to ssh to the pi using putty and Xming and c
 
 The Ethernet gives internet access for uploading to github. (not sure if the MAC address will still be registered on the university network though...)
 
-Both Pis need the pigpio library for GPIO control. I enable PIGPIO on startup by putting the command "pigpio &" in the /etc/rc.local file
+Both Pis need the pigpio library for GPIO control. I enable PIGPIO on startup by putting the command "sudo pigpiod" in the /etc/rc.local file
 
 Both TCP startup scripts on both host and client are started in /etc/rc.local.
 If you want to edit these scripts you will need to comment out the startup line and start the script manually after a reboot to see the print output.
