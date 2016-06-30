@@ -1,6 +1,6 @@
 Operation of the robot:
 
-This robot works using 2 raspberry pis communicating of WiFi. The host is the Pi on the robot, which hosts a WiFi
+This robot works using 2 raspberry pis communicating over WiFi. The host is the Pi on the robot, which hosts a WiFi
 hotspot called "Open Day TriTrack". 
 The Client is the arm which automatically connects to the host and sends information about the arm.
 
